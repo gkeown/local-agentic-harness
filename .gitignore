@@ -1,0 +1,10 @@
+# Never commit credentials. Per-project .env is loaded by direnv;
+# the env.example template is the only thing that should be tracked.
+.env
+.envrc
+
+# Editor / OS
+.DS_Store
+*.swp
+.vscode/
+.idea/
